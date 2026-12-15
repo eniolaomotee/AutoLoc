@@ -12,6 +12,7 @@ The configuration is in `fr.ece.autoloc.config.SecurityConfig`. The demo endpoin
 
 | Rule | Access |
 |---|---|
+| `/actuator/health`, `/actuator/prometheus` | Everyone, so that Prometheus can scrape the metrics (see `monitoring-notes.md`) |
 | `/api/public/**` | Everyone, no login needed |
 | `/api/admin/**` | Role `ADMIN` only |
 | `/api/**` | Role `USER` or `ADMIN` |
