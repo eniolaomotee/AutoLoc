@@ -32,6 +32,12 @@ Tested with HTTP Basic credentials against the running application:
 
 A wrong password on `/api/hello` also returns 401.
 
+Postman screenshots:
+
+- `screenshots/postman-200-public-ping.png`: `GET /api/public/ping` without authentication, 200.
+- `screenshots/postman-401-hello-anonymous.png`: `GET /api/hello` without authentication, 401.
+- `screenshots/postman-403-admin-report-student.png`: `GET /api/admin/report` as `student`, 403.
+
 ## 401 and 403
 
 - `401 Unauthorized` means the request is not authenticated: no credentials were sent, or they are wrong. The server does not know who is calling. Logging in can fix it.

@@ -82,6 +82,8 @@ The final configuration is `LAZY`. Contract reads stay light, and when the payme
 
 ## All associations
 
+The UML class diagram of the model is in `uml-class-diagram.png`.
+
 | Association | Mapping and owning side | Fetch | Cascade | Justification |
 |---|---|---|---|---|
 | Contrat to Paiement (Contract to Payment) | `@OneToMany` / `@ManyToOne`, `Paiement` owns the FK `contrat_id_contrat` | LAZY | ALL + orphanRemoval | Composition. Payments depend on their contract and are removed with it. Lazy because listing contracts rarely needs the payments. |
